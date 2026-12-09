@@ -274,7 +274,9 @@ a {
     flex: 1;
     min-height: 0;
     grid-template-columns: 1fr;
-    grid-template-rows: 1fr 1fr;
+    /* each half is at least as tall as its content, so the page scrolls
+       instead of one half covering the other */
+    grid-template-rows: repeat(2, minmax(min-content, 1fr));
   }
 
   .panel {
@@ -324,12 +326,8 @@ a {
   }
 }
 
-/* Short phones (e.g. iPhone SE): drop the descriptions so both fit */
+/* Short phones (e.g. iPhone SE): tighter spacing */
 @media (max-width: 760px) and (max-height: 700px) {
-  .panel__text {
-    display: none;
-  }
-
   .panel {
     padding: 22px 20px;
   }
@@ -378,10 +376,6 @@ a {
 
   .panel {
     padding: 64px 28px 44px;
-  }
-
-  .panel__text {
-    display: none;
   }
 
   .panel--portfolio .panel__avatar,
