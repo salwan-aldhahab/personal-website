@@ -69,7 +69,7 @@ function updateToTop() {
 }
 
 // ── Auto-hide the project-page header on scroll down ─────────
-// (only project pages have .page-header; the home page is unaffected)
+// (shared by the home page and project pages)
 const pageHeader = document.querySelector(".page-header");
 let lastScrollY = window.scrollY;
 function updateHeader() {
@@ -78,6 +78,7 @@ function updateHeader() {
   const goingDown = y > lastScrollY;
   // Hide once past the header; reveal when scrolling up or near the top.
   pageHeader.classList.toggle("page-header--hidden", goingDown && y > 140);
+  pageHeader.classList.toggle("page-header--scrolled", y > 10);
   lastScrollY = y;
 }
 
@@ -139,3 +140,4 @@ if (!prefersReducedMotion && "IntersectionObserver" in window) {
 highlightNav();
 updateProgress();
 updateToTop();
+updateHeader();
