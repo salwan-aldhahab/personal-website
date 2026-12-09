@@ -58,36 +58,36 @@
           <svg class="codesign" viewBox="0 0 340 200" role="img" aria-label="A silicon chip and code exchanging constraints and firmware in a continuous co-design loop">
             <defs>
               <marker id="cd-arrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto">
-                <path d="M0 0L6 3L0 6Z" fill="#4ecdc4"/>
+                <path d="M0 0L6 3L0 6Z" fill="#00B4D8"/>
               </marker>
               <marker id="cd-arrow-o" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto">
-                <path d="M0 0L6 3L0 6Z" fill="#f77f00"/>
+                <path d="M0 0L6 3L0 6Z" fill="#E6B830"/>
               </marker>
             </defs>
 
             <!-- top arc: silicon constraints flow to code -->
-            <path class="codesign__flow" d="M118 82 C150 44 190 44 222 82" fill="none" stroke="#4ecdc4" stroke-width="2.5" marker-end="url(#cd-arrow)"/>
-            <text x="170" y="38" text-anchor="middle" class="codesign__edge" fill="#4ecdc4">constraints</text>
+            <path class="codesign__flow" d="M118 82 C150 44 190 44 222 82" fill="none" stroke="#00B4D8" stroke-width="2.5" marker-end="url(#cd-arrow)"/>
+            <text x="170" y="38" text-anchor="middle" class="codesign__edge" fill="#00B4D8">constraints</text>
 
             <!-- bottom arc: firmware flows back to silicon -->
-            <path class="codesign__flow codesign__flow--rev" d="M222 118 C190 156 150 156 118 118" fill="none" stroke="#f77f00" stroke-width="2.5" marker-end="url(#cd-arrow-o)"/>
-            <text x="170" y="178" text-anchor="middle" class="codesign__edge" fill="#f77f00">firmware</text>
+            <path class="codesign__flow codesign__flow--rev" d="M222 118 C190 156 150 156 118 118" fill="none" stroke="#E6B830" stroke-width="2.5" marker-end="url(#cd-arrow-o)"/>
+            <text x="170" y="178" text-anchor="middle" class="codesign__edge" fill="#E6B830">firmware</text>
 
             <!-- left node: silicon -->
             <g>
-              <rect x="44" y="64" width="72" height="72" rx="14" fill="#0e1a34" stroke="#4ecdc4" stroke-width="2"/>
-              <g stroke="#4ecdc4" stroke-width="2" stroke-linecap="round">
+              <rect x="44" y="64" width="72" height="72" rx="14" fill="#172237" stroke="#00B4D8" stroke-width="2"/>
+              <g stroke="#00B4D8" stroke-width="2" stroke-linecap="round">
                 <line x1="62" y1="56" x2="62" y2="64"/><line x1="80" y1="56" x2="80" y2="64"/><line x1="98" y1="56" x2="98" y2="64"/>
                 <line x1="62" y1="136" x2="62" y2="144"/><line x1="80" y1="136" x2="80" y2="144"/><line x1="98" y1="136" x2="98" y2="144"/>
               </g>
-              <rect x="66" y="86" width="28" height="28" rx="4" fill="none" stroke="#4ecdc4" stroke-width="1.6" opacity="0.7"/>
+              <rect x="66" y="86" width="28" height="28" rx="4" fill="none" stroke="#00B4D8" stroke-width="1.6" opacity="0.7"/>
             </g>
             <text x="80" y="166" text-anchor="middle" class="codesign__label">SILICON</text>
 
             <!-- right node: code -->
             <g>
-              <rect x="224" y="64" width="72" height="72" rx="14" fill="#0e1a34" stroke="#f77f00" stroke-width="2"/>
-              <text x="260" y="109" text-anchor="middle" class="codesign__glyph" fill="#f77f00">&lt;/&gt;</text>
+              <rect x="224" y="64" width="72" height="72" rx="14" fill="#172237" stroke="#E6B830" stroke-width="2"/>
+              <text x="260" y="109" text-anchor="middle" class="codesign__glyph" fill="#E6B830">&lt;/&gt;</text>
             </g>
             <text x="260" y="166" text-anchor="middle" class="codesign__label">CODE</text>
 

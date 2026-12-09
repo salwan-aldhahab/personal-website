@@ -142,51 +142,51 @@
         <div class="wiring">
           <svg viewBox="0 0 720 230" role="img" aria-label="Wiring schematic from electrodes through the AD8232 to the ESP32">
             <!-- electrodes -->
-            <text x="32" y="32" fill="#6b7a99" font-size="11" text-anchor="middle" font-family="monospace">electrodes</text>
+            <text x="32" y="32" fill="#5E6E82" font-size="11" text-anchor="middle" font-family="monospace">electrodes</text>
             <circle cx="32" cy="90"  r="7" fill="#f25c54"/>
-            <circle cx="32" cy="135" r="7" fill="#4d8bf2"/>
-            <circle cx="32" cy="180" r="7" fill="#9aa3b5"/>
-            <text x="50" y="94"  fill="#94a2c4" font-size="11" font-family="monospace">RA</text>
-            <text x="50" y="139" fill="#94a2c4" font-size="11" font-family="monospace">LA</text>
-            <text x="50" y="184" fill="#94a2c4" font-size="11" font-family="monospace">RL</text>
+            <circle cx="32" cy="135" r="7" fill="#00B4D8"/>
+            <circle cx="32" cy="180" r="7" fill="#8A9BAE"/>
+            <text x="50" y="94"  fill="#8A9BAE" font-size="11" font-family="monospace">RA</text>
+            <text x="50" y="139" fill="#8A9BAE" font-size="11" font-family="monospace">LA</text>
+            <text x="50" y="184" fill="#8A9BAE" font-size="11" font-family="monospace">RL</text>
 
             <!-- electrode wires -->
             <path d="M39,90  H130" stroke="#f25c54" stroke-width="2.5" fill="none"/>
-            <path d="M39,135 H130" stroke="#4d8bf2" stroke-width="2.5" fill="none"/>
-            <path d="M39,180 H130" stroke="#9aa3b5" stroke-width="2.5" fill="none"/>
+            <path d="M39,135 H130" stroke="#00B4D8" stroke-width="2.5" fill="none"/>
+            <path d="M39,180 H130" stroke="#8A9BAE" stroke-width="2.5" fill="none"/>
 
             <!-- AD8232 chip -->
-            <rect x="130" y="55" width="160" height="150" rx="8" fill="#111a35" stroke="rgba(255,255,255,0.2)"/>
-            <text x="210" y="80" fill="#e6e9f0" font-size="14" font-weight="600" text-anchor="middle" font-family="monospace">AD8232</text>
-            <text x="210" y="98" fill="#6b7a99" font-size="9"  text-anchor="middle" font-family="monospace">analog front-end</text>
-            <text x="140" y="139" fill="#94a2c4" font-size="10" font-family="monospace">RA/LA/RL</text>
-            <text x="280" y="94"  fill="#4ecdc4" font-size="10" text-anchor="end" font-family="monospace">OUTPUT</text>
+            <rect x="130" y="55" width="160" height="150" rx="8" fill="#172237" stroke="rgba(255,255,255,0.2)"/>
+            <text x="210" y="80" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle" font-family="monospace">AD8232</text>
+            <text x="210" y="98" fill="#5E6E82" font-size="9"  text-anchor="middle" font-family="monospace">analog front-end</text>
+            <text x="140" y="139" fill="#8A9BAE" font-size="10" font-family="monospace">RA/LA/RL</text>
+            <text x="280" y="94"  fill="#00B4D8" font-size="10" text-anchor="end" font-family="monospace">OUTPUT</text>
             <text x="280" y="139" fill="#f25c54" font-size="10" text-anchor="end" font-family="monospace">3.3V</text>
-            <text x="280" y="184" fill="#9aa3b5" font-size="10" text-anchor="end" font-family="monospace">GND</text>
+            <text x="280" y="184" fill="#8A9BAE" font-size="10" text-anchor="end" font-family="monospace">GND</text>
 
             <!-- AD8232 -> ESP32 wires -->
-            <path d="M290,90  H470" stroke="#4ecdc4" stroke-width="2.5" fill="none"/>
+            <path d="M290,90  H470" stroke="#00B4D8" stroke-width="2.5" fill="none"/>
             <path d="M290,135 H470" stroke="#f25c54" stroke-width="2.5" fill="none"/>
-            <path d="M290,180 H470" stroke="#9aa3b5" stroke-width="2.5" fill="none"/>
-            <text x="380" y="82"  fill="#6b7a99" font-size="9" text-anchor="middle" font-family="monospace">analog ECG</text>
+            <path d="M290,180 H470" stroke="#8A9BAE" stroke-width="2.5" fill="none"/>
+            <text x="380" y="82"  fill="#5E6E82" font-size="9" text-anchor="middle" font-family="monospace">analog ECG</text>
 
             <!-- ESP32 chip -->
-            <rect x="470" y="55" width="160" height="150" rx="8" fill="#111a35" stroke="rgba(255,255,255,0.2)"/>
-            <text x="550" y="86" fill="#e6e9f0" font-size="14" font-weight="600" text-anchor="middle" font-family="monospace">ESP32</text>
-            <text x="480" y="94"  fill="#4ecdc4" font-size="10" font-family="monospace">GPIO36</text>
+            <rect x="470" y="55" width="160" height="150" rx="8" fill="#172237" stroke="rgba(255,255,255,0.2)"/>
+            <text x="550" y="86" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle" font-family="monospace">ESP32</text>
+            <text x="480" y="94"  fill="#00B4D8" font-size="10" font-family="monospace">GPIO36</text>
             <text x="480" y="139" fill="#f25c54" font-size="10" font-family="monospace">3V3</text>
-            <text x="480" y="184" fill="#9aa3b5" font-size="10" font-family="monospace">GND</text>
-            <text x="550" y="170" fill="#6b7a99" font-size="9" text-anchor="middle" font-family="monospace">ADC1_CH0 · 0–4095</text>
+            <text x="480" y="184" fill="#8A9BAE" font-size="10" font-family="monospace">GND</text>
+            <text x="550" y="170" fill="#5E6E82" font-size="9" text-anchor="middle" font-family="monospace">ADC1_CH0 · 0–4095</text>
 
             <!-- junction dots -->
             <circle cx="130" cy="90" r="3" fill="#f25c54"/>
-            <circle cx="290" cy="90" r="3" fill="#4ecdc4"/>
-            <circle cx="470" cy="90" r="3" fill="#4ecdc4"/>
+            <circle cx="290" cy="90" r="3" fill="#00B4D8"/>
+            <circle cx="470" cy="90" r="3" fill="#00B4D8"/>
           </svg>
           <div class="wiring__legend">
-            <span><span class="wiring__swatch" style="background:#4ecdc4"></span>Analog ECG → GPIO36</span>
+            <span><span class="wiring__swatch" style="background:#00B4D8"></span>Analog ECG → GPIO36</span>
             <span><span class="wiring__swatch" style="background:#f25c54"></span>3.3 V power</span>
-            <span><span class="wiring__swatch" style="background:#9aa3b5"></span>Ground</span>
+            <span><span class="wiring__swatch" style="background:#8A9BAE"></span>Ground</span>
           </div>
         </div>
 
