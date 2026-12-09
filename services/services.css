@@ -438,7 +438,7 @@ p {
   bottom: -60px;
   width: 260px;
   height: 260px;
-  background: url("../images/logo/logo-web.png") center / contain no-repeat;
+  background: url("assets/logo-web.png") center / contain no-repeat;
   opacity: 0.18;
   transform: rotate(-12deg);
   pointer-events: none;

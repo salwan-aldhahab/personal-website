@@ -1,0 +1,278 @@
+/* Landing page (aldhahab.me) — chooses between Portfolio and Services. */
+
+:root {
+  --gold: #E6B830;
+  --gold-light: #F4D068;
+  --cyan: #00E5FF;
+  --blue: #00B4D8;
+  --cobalt: #0077B6;
+  --white: #FFFFFF;
+  --slate: #8A9BAE;
+  --navy: #172237;
+  --charcoal: #0A0E17;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  background: var(--charcoal);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Brand bar ── */
+.brand {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 22px 16px;
+  pointer-events: none;
+}
+
+.brand__logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.brand__name {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+  background: linear-gradient(90deg, var(--gold-light), var(--gold) 45%, var(--blue) 70%, var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ── Split panels ── */
+.split {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.panel {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 110px clamp(24px, 6vw, 80px) 80px;
+  overflow: hidden;
+  isolation: isolate;
+  transition: flex-grow 0.4s ease;
+}
+
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  z-index: -1;
+  opacity: 0.8;
+  transition: opacity 0.4s ease, transform 0.6s ease;
+}
+
+.panel:hover::before,
+.panel:focus-visible::before {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.panel__inner {
+  max-width: 420px;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.panel:hover .panel__inner,
+.panel:focus-visible .panel__inner {
+  transform: translateY(-6px);
+}
+
+.panel:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: -6px;
+}
+
+.panel__eyebrow {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.panel__title {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  line-height: 1.1;
+}
+
+.panel__text {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 1.02rem;
+}
+
+.panel__cta {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, gap 0.2s ease;
+}
+
+.panel:hover .panel__cta,
+.panel:focus-visible .panel__cta {
+  gap: 14px;
+}
+
+/* Portfolio — dark side */
+.panel--portfolio {
+  background: var(--charcoal);
+}
+
+.panel--portfolio::before {
+  background:
+    radial-gradient(40% 40% at 30% 30%, rgba(0, 229, 255, 0.18), transparent 70%),
+    radial-gradient(40% 40% at 70% 80%, rgba(0, 119, 182, 0.25), transparent 70%),
+    linear-gradient(160deg, var(--navy), var(--charcoal));
+}
+
+.panel--portfolio .panel__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--cyan);
+  box-shadow: 0 0 34px rgba(0, 229, 255, 0.35);
+}
+
+.panel--portfolio .panel__eyebrow {
+  color: var(--cyan);
+}
+
+.panel--portfolio .panel__text {
+  color: var(--slate);
+}
+
+.panel--portfolio .panel__cta {
+  color: var(--charcoal);
+  background: linear-gradient(120deg, var(--cyan), var(--blue));
+  box-shadow: 0 12px 30px rgba(0, 229, 255, 0.28);
+}
+
+/* Services — light side */
+.panel--services {
+  background: var(--white);
+  color: var(--charcoal);
+}
+
+.panel--services::before {
+  background:
+    radial-gradient(40% 40% at 70% 25%, rgba(244, 208, 104, 0.35), transparent 70%),
+    radial-gradient(40% 40% at 30% 80%, rgba(0, 229, 255, 0.18), transparent 70%),
+    var(--white);
+}
+
+.panel--services .panel__mark {
+  width: 130px;
+  height: 120px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 20px rgba(23, 34, 55, 0.18));
+}
+
+.panel--services .panel__eyebrow {
+  color: var(--cobalt);
+}
+
+.panel--services .panel__text {
+  color: #51627A;
+}
+
+.panel--services .panel__cta {
+  color: var(--charcoal);
+  background: linear-gradient(120deg, var(--gold-light), var(--gold));
+  box-shadow: 0 12px 30px rgba(184, 134, 11, 0.3);
+}
+
+/* ── Footer ── */
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 18px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--slate);
+  pointer-events: none;
+}
+
+/* ── Phones / tablets: stack the panels ── */
+@media (max-width: 760px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 96px 24px 56px;
+  }
+
+  .panel--services {
+    padding-top: 56px;
+    padding-bottom: 80px;
+  }
+
+  .brand {
+    background: rgba(10, 14, 23, 0.7);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    padding: 14px;
+  }
+
+  .footer {
+    position: static;
+    background: var(--white);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel::before,
+  .panel__inner,
+  .panel__cta {
+    transition: none;
+  }
+}

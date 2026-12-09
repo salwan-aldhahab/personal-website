@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salwan's Personal Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/website-icon.jpeg" sizes="32x32">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="nav-shell">
+      <div class="logo">
+        <img src="images/profile.jpg" alt="Salwan Aldhahab headshot">
+        <div class="logo__text">
+          <span class="logo__name">Salwan Aldhahab</span>
+          <span class="logo__subtitle">Hardware & Software Engineer</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero__content">
+      <h1>Engineering reliable systems across hardware and software.</h1>
+      <p class="lede">Computer Engineer with experience in system-level design, embedded and digital hardware,
+      and software development. Focused on building clear, maintainable, and performance-driven solutions.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#projects">See projects</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="section__header">
+        <p class="eyebrow">About</p>
+        <h2>Who I am</h2>
+      </div>
+      <div class="about">
+        <div class="about__text">
+          <p>I'm Salwan Aldhahab, a Computer Engineer who gets fired up by building across every layer of the stack.</p>
+          <p>I thrive in the space between transistors and applications, circuits and code — chasing problems wherever they lead, whether the answer lives in hardware or software.</p>
+          <blockquote class="about__quote">
+            What excites me most is <strong>co-design</strong>: that spark when a firmware choice reshapes the silicon, and a silicon constraint rewrites the code. It's where I do my best work.
+          </blockquote>
+          <p>I hold a Specialized Honours BEng in Computer Engineering from York University — and I'm just getting started. To me, engineering isn't about what you already know; it's about how fast and how eagerly you learn what you don't.</p>
+        </div>
+
+        <aside class="about__visual">
+          <svg class="codesign" viewBox="0 0 340 200" role="img" aria-label="A silicon chip and code exchanging constraints and firmware in a continuous co-design loop">
+            <defs>
+              <marker id="cd-arrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto">
+                <path d="M0 0L6 3L0 6Z" fill="#00B4D8"/>
+              </marker>
+              <marker id="cd-arrow-o" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto">
+                <path d="M0 0L6 3L0 6Z" fill="#E6B830"/>
+              </marker>
+            </defs>
+
+            <!-- top arc: silicon constraints flow to code -->
+            <path class="codesign__flow" d="M118 82 C150 44 190 44 222 82" fill="none" stroke="#00B4D8" stroke-width="2.5" marker-end="url(#cd-arrow)"/>
+            <text x="170" y="38" text-anchor="middle" class="codesign__edge" fill="#00B4D8">constraints</text>
+
+            <!-- bottom arc: firmware flows back to silicon -->
+            <path class="codesign__flow codesign__flow--rev" d="M222 118 C190 156 150 156 118 118" fill="none" stroke="#E6B830" stroke-width="2.5" marker-end="url(#cd-arrow-o)"/>
+            <text x="170" y="178" text-anchor="middle" class="codesign__edge" fill="#E6B830">firmware</text>
+
+            <!-- left node: silicon -->
+            <g>
+              <rect x="44" y="64" width="72" height="72" rx="14" fill="#172237" stroke="#00B4D8" stroke-width="2"/>
+              <g stroke="#00B4D8" stroke-width="2" stroke-linecap="round">
+                <line x1="62" y1="56" x2="62" y2="64"/><line x1="80" y1="56" x2="80" y2="64"/><line x1="98" y1="56" x2="98" y2="64"/>
+                <line x1="62" y1="136" x2="62" y2="144"/><line x1="80" y1="136" x2="80" y2="144"/><line x1="98" y1="136" x2="98" y2="144"/>
+              </g>
+              <rect x="66" y="86" width="28" height="28" rx="4" fill="none" stroke="#00B4D8" stroke-width="1.6" opacity="0.7"/>
+            </g>
+            <text x="80" y="166" text-anchor="middle" class="codesign__label">SILICON</text>
+
+            <!-- right node: code -->
+            <g>
+              <rect x="224" y="64" width="72" height="72" rx="14" fill="#172237" stroke="#E6B830" stroke-width="2"/>
+              <text x="260" y="109" text-anchor="middle" class="codesign__glyph" fill="#E6B830">&lt;/&gt;</text>
+            </g>
+            <text x="260" y="166" text-anchor="middle" class="codesign__label">CODE</text>
+
+            <!-- center label -->
+            <text x="170" y="104" text-anchor="middle" class="codesign__center">CO·DESIGN</text>
+          </svg>
+          <p class="about__visual-caption">Hardware &amp; software, in a continuous loop</p>
+        </aside>
+      </div>
+
+      <ul class="about__highlights">
+        <li class="highlight">
+          <span class="highlight__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10 12 5 2 10l10 5 10-5z"/>
+              <path d="M6 12v5c0 1.2 2.7 3 6 3s6-1.8 6-3v-5"/>
+              <path d="M22 10v6"/>
+            </svg>
+          </span>
+          <div>
+            <p class="highlight__title">Specialized Honours BEng</p>
+            <p class="highlight__sub">Computer Engineering · York University</p>
+          </div>
+        </li>
+        <li class="highlight">
+          <span class="highlight__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="7" y="7" width="10" height="10" rx="2"/>
+              <path d="M10 3v2M14 3v2M10 19v2M14 19v2M3 10h2M3 14h2M19 10h2M19 14h2"/>
+            </svg>
+          </span>
+          <div>
+            <p class="highlight__title">Hardware</p>
+            <p class="highlight__sub">RTL · FPGA · ASIC · embedded</p>
+          </div>
+        </li>
+        <li class="highlight">
+          <span class="highlight__icon highlight__icon--accent" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="8 7 3 12 8 17"/>
+              <polyline points="16 7 21 12 16 17"/>
+            </svg>
+          </span>
+          <div>
+            <p class="highlight__title">Software</p>
+            <p class="highlight__sub">Full-stack · DSP · systems</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__header">
+        <p class="eyebrow">Projects</p>
+        <h2>Recent work</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card card--project">
+          <div class="card__media">
+            <img src="images/ecg/device-worn.jpg" alt="Wearable ECG monitor with 3D-printed enclosure and electrode leads">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__num">01</span>
+              <span class="card__tag">Embedded Systems</span>
+            </div>
+            <h3>Wearable ECG Holter Monitor</h3>
+            <p>Wearable ESP32 + AD8232 node that streams real-time ECG over Wi-Fi through an 8-stage DSP pipeline to a live browser dashboard.</p>
+            <ul class="pill-list">
+              <li>ESP32</li>
+              <li>Django Channels</li>
+              <li>SciPy</li>
+              <li>Chart.js</li>
+            </ul>
+            <a href="projects/project-1.html" class="text-link">Read more <span class="text-link__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card card--project">
+          <div class="card__media card__media--art">
+            <img src="images/covers/project-02.svg" alt="Diagram of a RISC-V CPU streaming UART input to a VGA display">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__num">02</span>
+              <span class="card__tag">Digital Systems</span>
+            </div>
+            <h3>32-bit RISC-V Processor (UART + VGA)</h3>
+            <p>Custom RV32I CPU on the DE10-Lite FPGA — instructions streamed over UART through a 5-stage pipeline with valid/flush handshakes, register state on VGA.</p>
+            <ul class="pill-list">
+              <li>Verilog</li>
+              <li>RISC-V</li>
+              <li>FPGA</li>
+              <li>VGA</li>
+            </ul>
+            <a href="projects/project-2.html" class="text-link">Read more <span class="text-link__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card card--project">
+          <div class="card__media card__media--art">
+            <img src="images/covers/project-03.svg" alt="Five-stage RISC-V pipeline diagram with a forwarding path, verified 64 of 64">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__num">03</span>
+              <span class="card__tag">Computer Architecture</span>
+            </div>
+            <h3>Pipelined RV32I RISC-V Core</h3>
+            <p>Five-stage RV32I core in SystemVerilog with a forwarding/stall/flush hazard unit — verified across the full rv32-bmarks suite (64/64 pass).</p>
+            <ul class="pill-list">
+              <li>SystemVerilog</li>
+              <li>RV32I</li>
+              <li>Pipeline</li>
+              <li>Verification</li>
+            </ul>
+            <a href="projects/project-3.html" class="text-link">Read more <span class="text-link__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card card--project">
+          <div class="card__media">
+            <img src="images/alu-rtl-to-gds/fig16_hier_pnr.png" alt="Innovus place-and-route layout of the 32-bit hierarchical ALU">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__num">04</span>
+              <span class="card__tag">Digital VLSI</span>
+            </div>
+            <h3>32-bit ALU — RTL to GDSII</h3>
+            <p>Complete Cadence ASIC flow for a bit-slice 32-bit ALU on GPDK045 45 nm — RTL, synthesis, place-and-route, signoff and pad-frame integration.</p>
+            <ul class="pill-list">
+              <li>Verilog</li>
+              <li>Cadence</li>
+              <li>45 nm</li>
+              <li>ASIC</li>
+            </ul>
+            <a href="projects/project-4.html" class="text-link">Read more <span class="text-link__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="card card--project">
+          <div class="card__media card__media--art">
+            <img src="images/covers/project-05.svg" alt="YUPlanner web app showing a weekly course schedule built with React, Spring Boot and MySQL">
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="card__num">05</span>
+              <span class="card__tag">Full-Stack Web App</span>
+            </div>
+            <h3>YUPlanner</h3>
+            <p>Three-tier academic planner — React SPA + Spring Boot REST API + MySQL — with course scheduling, professor ratings and PDF export across student/professor/advisor roles.</p>
+            <ul class="pill-list">
+              <li>React</li>
+              <li>Spring Boot</li>
+              <li>MySQL</li>
+              <li>REST</li>
+            </ul>
+            <a href="projects/project-5.html" class="text-link">Read more <span class="text-link__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section__header">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s talk</h2>
+      </div>
+      <div class="contact">
+        <a class="contact__link" href="mailto:salwan.aldhahab@gmail.com" aria-label="Email Salwan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+        </a>
+        <a class="contact__link" href="tel:+16478987757" aria-label="Call Salwan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </a>
+        <a class="contact__link" href="https://www.linkedin.com/in/salwan-aldhahab" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3.2 9h3.56v11.5H3.2zM9.24 9h3.41v1.57h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.25 2.36 4.25 5.43v5.85h-3.55v-5.19c0-1.24-.02-2.83-1.72-2.83-1.73 0-1.99 1.35-1.99 2.74v5.28H9.24z"/>
+          </svg>
+        </a>
+        <a class="contact__link" href="https://github.com/salwan-aldhahab" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.5 2.87 8.32 6.84 9.67.5.09.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.4 9.4 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.03 10.03 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Salwan Aldhahab. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
