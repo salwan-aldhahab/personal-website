@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Salwan Aldhahab Services</title>
+  <meta name="description" content="Tell Salwan Aldhahab about your software, website, AI, IT, electronics or automotive electronics project and set up a time to talk.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../assets/favicon.png" sizes="64x64">
+  <link rel="apple-touch-icon" href="../assets/logo-web.png">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="../services.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="nav-shell">
+      <a class="logo" href="../">
+        <img src="../assets/logo-web.png" alt="Salwan Aldhahab SA logo">
+        <div class="logo__text">
+          <span class="logo__name">Salwan Aldhahab</span>
+          <span class="logo__subtitle">Software &amp; Electronics Developer</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../#process">How it works</a>
+        <a href="./" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="project-page contact-page">
+    <div class="contact-intro">
+      <p class="eyebrow">Contact</p>
+      <h1>Tell me about your <span class="gradient-text">project</span></h1>
+      <p class="lede">Fill in the form and I’ll get back to you to set up a time to talk. It takes about two minutes, and you don’t need any technical details.</p>
+    </div>
+
+    <div class="contact-layout">
+      <section class="section contact-card" aria-labelledby="form-title">
+        <h2 id="form-title" class="visually-hidden">Project request form</h2>
+
+        <form id="contact-form" class="contact-form" action="https://formsubmit.co/salwan.aldhahab@gmail.com" method="POST" novalidate>
+          <!-- FormSubmit settings -->
+          <input type="hidden" name="_subject" value="New project request from aldhahab.me">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://aldhahab.me/services/contact/?sent=1">
+          <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <fieldset class="form-step">
+            <legend><span class="form-step__num">1</span> About you</legend>
+            <div class="field-grid">
+              <div class="field">
+                <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <p class="field__error" id="name-error"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+                <p class="field__error" id="email-error"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span class="opt">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+              </div>
+              <div class="field">
+                <label for="business">Business name <span class="opt">(optional)</span></label>
+                <input id="business" name="business" type="text" autocomplete="organization">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" id="services-field" aria-describedby="services-hint services-error">
+            <legend><span class="form-step__num">2</span> <span>What do you need help with? <span class="req" aria-hidden="true">*</span></span></legend>
+            <p class="field__hint" id="services-hint">Pick one or more. Not sure? Choose “Not sure yet” and describe the problem below.</p>
+            <div class="choice-grid">
+              <label class="choice"><input type="checkbox" name="services" value="Software Development" data-id="01"><span>Software Development</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="Websites &amp; Apps" data-id="02"><span>Websites &amp; Apps</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="AI Integration" data-id="03"><span>AI Integration</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="IT Infrastructure &amp; Automation" data-id="04"><span>IT Infrastructure &amp; Automation</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="Electrical Design" data-id="05"><span>Electrical Design</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="Electronics System Development" data-id="06"><span>Electronics System Development</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="Automotive Electronics" data-id="07"><span>Automotive Electronics</span></label>
+              <label class="choice"><input type="checkbox" name="services" value="Not sure yet" data-id="other"><span>Not sure yet</span></label>
+            </div>
+            <p class="field__error" id="services-error"></p>
+          </fieldset>
+
+          <fieldset class="form-step">
+            <legend><span class="form-step__num">3</span> Your project</legend>
+            <div class="field">
+              <label for="message">Describe what you need <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" required minlength="20" aria-describedby="message-hint message-error" placeholder="What’s the problem or idea? What do you use today? Anything that’s urgent?"></textarea>
+              <p class="field__hint" id="message-hint">A few sentences is plenty.</p>
+              <p class="field__error" id="message-error"></p>
+            </div>
+            <div class="field field--half">
+              <label for="timeline">When do you need it? <span class="opt">(optional)</span></label>
+              <select id="timeline" name="timeline">
+                <option value="">Choose a timeline</option>
+                <option>As soon as possible</option>
+                <option>Within a month</option>
+                <option>In 1–3 months</option>
+                <option>Just exploring for now</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step">
+            <legend><span class="form-step__num">4</span> Let’s set up a time to talk</legend>
+            <p class="field__hint">How would you like to meet?</p>
+            <div class="choice-grid choice-grid--row">
+              <label class="choice"><input type="radio" name="meeting" value="Video call" checked><span>Video call</span></label>
+              <label class="choice"><input type="radio" name="meeting" value="Phone call"><span>Phone call</span></label>
+              <label class="choice"><input type="radio" name="meeting" value="In person"><span>In person</span></label>
+            </div>
+            <div class="field">
+              <label for="availability">Best days and times for you <span class="opt">(optional)</span></label>
+              <input id="availability" name="availability" type="text" placeholder="e.g. weekdays after 5 pm">
+            </div>
+          </fieldset>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn--submit">
+              <span class="btn__label">Send message</span>
+            </button>
+            <p class="form-note">I’ll only use your details to reply to this request.</p>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="form-success" id="form-success" hidden tabindex="-1">
+          <span class="form-success__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12.5 10 17 19 7"></polyline></svg>
+          </span>
+          <h2>Thanks, your message is on its way!</h2>
+          <p>I’ll read it and email you back to set up a time to talk. If it’s urgent, you can also reach me at <a href="mailto:salwan.aldhahab@gmail.com">salwan.aldhahab@gmail.com</a>.</p>
+          <a href="../" class="btn btn--outline">Back to services</a>
+        </div>
+      </section>
+
+      <aside class="contact-aside" aria-label="What happens next">
+        <div class="aside-card">
+          <h2>What happens next</h2>
+          <ol class="next-steps">
+            <li><span>1</span><div><strong>I read your request</strong> and may ask a quick question by email.</div></li>
+            <li><span>2</span><div><strong>We meet</strong> by video, phone or in person, at a time that suits you.</div></li>
+            <li><span>3</span><div><strong>You get a written scope</strong> with a fixed or milestone price before any work starts.</div></li>
+          </ol>
+        </div>
+        <div class="aside-card aside-card--alt">
+          <h2>Prefer another way?</h2>
+          <a class="aside-link" href="mailto:salwan.aldhahab@gmail.com?subject=Services%20inquiry">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+            salwan.aldhahab@gmail.com
+          </a>
+          <a class="aside-link" href="https://www.linkedin.com/in/salwan-aldhahab" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"></path></svg>
+            Message on LinkedIn
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <img src="../assets/logo-web.png" alt="" aria-hidden="true">
+    <p>&copy; <span id="year"></span> Salwan Aldhahab. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="../services.js" defer></script>
+  <script src="contact.js" defer></script>
+</body>
+</html>

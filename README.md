@@ -28,6 +28,7 @@ Two websites served from one domain with GitHub Pages.
 │   ├── index.html
 │   ├── services.css
 │   ├── services.js
+│   ├── contact/        # aldhahab.me/services/contact: client request form
 │   └── assets/         # logo + favicon
 ├── _brand/             # source logo / palette files (not published)
 ├── _documents/         # services catalog LaTeX + PDF (not published)
@@ -64,3 +65,10 @@ Tectonic is a single download with no install; TeX Live on Ubuntu is
 `sudo apt install texlive-latex-extra texlive-fonts-recommended latexmk`.
 The web page uses shorter, plain-language wording; when a service is added or
 removed, update both `services/index.html` and the catalog.
+
+## Contact form
+
+`services/contact/` posts to [FormSubmit](https://formsubmit.co), which emails each
+request to salwan.aldhahab@gmail.com (no account or server needed).
+The very first submission sends an activation email to that address; click
+**Activate Form** in it once, and every later request arrives directly.
