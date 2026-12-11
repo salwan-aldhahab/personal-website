@@ -56,7 +56,7 @@ a {
 }
 
 .brand__logo {
-  width: 40px;
+  width: 64px;
   height: 40px;
   object-fit: contain;
 }
@@ -261,7 +261,7 @@ a {
   }
 
   .brand__logo {
-    width: 34px;
+    width: 56px;
     height: 34px;
   }
 
@@ -351,6 +351,10 @@ a {
   .panel--services .panel__mark {
     width: 58px;
     height: 58px;
+  }
+
+  .panel--services .panel__mark {
+    width: 84px;
   }
 
   .panel__title {

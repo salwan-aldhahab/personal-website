@@ -118,8 +118,8 @@ p {
 }
 
 .logo img {
-  width: 52px;
-  height: 52px;
+  width: 76px;
+  height: 48px;
   object-fit: contain;
   flex-shrink: 0;
 }
