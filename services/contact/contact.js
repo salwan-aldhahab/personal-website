@@ -10,6 +10,10 @@ const submitLabel = submitBtn.querySelector(".btn__label");
 
 const ENDPOINT = "https://formsubmit.co/ajax/salwan.aldhahab@gmail.com";
 
+// Confirmation email FormSubmit sends to the client after they submit.
+const AUTORESPONSE =
+  "Thanks for reaching out! I've received your project request and will email you within 1–2 business days to set up a time to talk. — Salwan Aldhahab, aldhahab.me/services";
+
 const params = new URLSearchParams(window.location.search);
 
 function showSuccess() {
@@ -133,6 +137,7 @@ form.addEventListener("submit", async (event) => {
     _subject: `New project request: ${data.getAll("services").join(", ")}`,
     _template: "table",
     _captcha: "false",
+    _autoresponse: AUTORESPONSE,
     name: data.get("name").trim(),
     email: data.get("email").trim(),
     phone: data.get("phone").trim() || "Not given",
