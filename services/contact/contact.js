@@ -150,18 +150,31 @@ form.addEventListener("submit", async (event) => {
   };
 
   setSending(true);
+  // FormSubmit's free server can take several seconds (it also sends the
+  // client's confirmation email), so reassure the visitor and give up after 30 s.
+  const slowNote = setTimeout(() => {
+    statusEl.textContent = "Still sending… this can take up to 15 seconds. Please keep this page open.";
+  }, 3000);
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 30000);
   try {
     const res = await fetch(ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(payload),
+      signal: controller.signal,
     });
     const result = await res.json().catch(() => ({}));
     if (!res.ok || String(result.success) !== "true") {
       throw new Error(result.message || `HTTP ${res.status}`);
     }
+    clearTimeout(slowNote);
+    clearTimeout(timeout);
+    statusEl.textContent = "";
     showSuccess();
   } catch (err) {
+    clearTimeout(slowNote);
+    clearTimeout(timeout);
     statusEl.classList.add("is-error");
     statusEl.innerHTML =
       'Sorry, your message couldn’t be sent. Please try again, or email me directly at ' +
