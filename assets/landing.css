@@ -137,6 +137,16 @@ a {
   line-height: 1.1;
 }
 
+/* services title stays on one line, scaling with the panel width */
+.panel--services .panel__inner {
+  max-width: 500px;
+}
+
+.panel--services .panel__title {
+  font-size: clamp(1rem, 2.25vw, 2.2rem);
+  white-space: nowrap;
+}
+
 .panel__text {
   margin: 0;
   line-height: 1.6;
@@ -305,6 +315,10 @@ a {
 
   .panel__title {
     font-size: 1.6rem;
+  }
+
+  .panel--services .panel__title {
+    font-size: min(1.7rem, 5.3vw);
   }
 
   .panel__text {

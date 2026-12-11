@@ -1,0 +1,216 @@
+% aldhahab.me — Services Catalog
+% Build:  tectonic aldhahab-services-catalog.tex   (or pdflatex/xelatex, run twice for "Page X of Y")
+%   or:   latexmk -pdf aldhahab-services-catalog.tex
+% Needs a standard TeX Live install (Ubuntu: sudo apt install texlive-latex-extra texlive-fonts-recommended)
+
+\documentclass[11pt,letterpaper]{article}
+
+% ── Page & fonts ─────────────────────────────────────────────
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage[scaled=0.95]{helvet}
+\else % XeLaTeX / LuaLaTeX / Tectonic
+  \usepackage{fontspec}
+  \setsansfont{texgyreheros}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+    ItalicFont=*-italic, BoldItalicFont=*-bolditalic, Scale=0.95]
+\fi
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=0.8in,top=0.7in,bottom=0.85in,headheight=14pt]{geometry}
+\usepackage{microtype}
+
+% ── Packages ─────────────────────────────────────────────────
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{ragged2e}
+\usepackage{needspace}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+
+% ── Aldhahab brand palette ──────────────────────────────────
+\definecolor{gold}{HTML}{E6B830}
+\definecolor{solaramber}{HTML}{F4D068}
+\definecolor{brass}{HTML}{B8860B}
+\definecolor{cyan}{HTML}{00E5FF}
+\definecolor{infrablue}{HTML}{00B4D8}
+\definecolor{cobalt}{HTML}{0077B6}
+\definecolor{slate}{HTML}{8A9BAE}
+\definecolor{navy}{HTML}{172237}
+\definecolor{charcoal}{HTML}{0A0E17}
+\definecolor{muted}{HTML}{51627A}
+\definecolor{rowtint}{HTML}{F3F7FA}
+\definecolor{goldtint}{HTML}{FBF3D9}
+
+\hypersetup{
+  pdftitle={aldhahab.me Services Catalog},
+  pdfauthor={Salwan Aldhahab},
+  pdfsubject={Technical, Digital, Hardware \& Automotive Electronics Services}
+}
+
+\color{navy}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\widowpenalty=10000
+\clubpenalty=10000
+\setlength{\parskip}{5pt}
+\linespread{1.08}
+
+% ── Header / footer ─────────────────────────────────────────
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footrule}{{\color{slate!50}\hrule width\headwidth height\footrulewidth}\vskip 4pt}
+\fancyfoot[L]{\small\color{muted}aldhahab.me — Services Catalog}
+\fancyfoot[R]{\small\color{muted}Page \thepage\ of \pageref{LastPage}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\small\color{muted}aldhahab.me — Services Catalog}\fancyfoot[R]{\small\color{muted}Page \thepage\ of \pageref{LastPage}}}
+
+% ── Headings ────────────────────────────────────────────────
+% Part banner:  \partbanner{PART I — ...}
+\newcommand{\partbanner}[1]{%
+  \par\needspace{11\baselineskip}\vspace{14pt}%
+  \noindent{\color{brass}\rule[-3pt]{3.5pt}{13pt}}\hspace{8pt}%
+  {\color{brass}\small\bfseries\MakeUppercase{#1}}%
+  \par\vspace{2pt}}
+
+% Service heading:  \service{01}{Title}{Italic tagline}
+\newcommand{\service}[3]{%
+  \par\needspace{8\baselineskip}\vspace{12pt}%
+  {\Large\bfseries{\color{brass}#1}\hspace{0.5em}{\color{charcoal}#2}}\par
+  \vspace{-3pt}{\color{slate!60}\rule{\linewidth}{0.6pt}}\par
+  \vspace{1pt}{\color{muted}\itshape #3}\par\vspace{-2pt}}
+
+\setlist[itemize]{leftmargin=1.3em,itemsep=3pt,topsep=3pt,label={\color{infrablue}\small$\blacksquare$}}
+\newcommand{\svc}[2]{\item \textbf{\color{charcoal}#1:} #2}
+
+\begin{document}
+\RaggedRight
+
+% ── Title block ─────────────────────────────────────────────
+\begin{minipage}[c]{0.16\linewidth}
+  \includegraphics[width=\linewidth]{../assets/brand/logo-web.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.5\linewidth}
+  {\fontsize{26}{30}\selectfont\bfseries\color{charcoal}aldhahab.me}\par
+  \vspace{2pt}{\large\color{muted}Salwan Aldhahab — Services Catalog}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.3\linewidth}\raggedleft
+  {\bfseries\color{cobalt}\href{https://aldhahab.me/services}{aldhahab.me/services}}\par
+  {\small\color{muted}\href{mailto:salwan.aldhahab@gmail.com}{salwan.aldhahab@gmail.com}}
+\end{minipage}
+
+\vspace{8pt}
+{\large\color{muted}Technical, Digital, Hardware \& Automotive Electronics Services}\par
+\vspace{2pt}
+{\color{gold}\rule{0.5\linewidth}{2pt}}{\color{infrablue}\rule{0.5\linewidth}{2pt}}
+
+\vspace{6pt}
+Practical, fixed-scope technical solutions built specifically for small businesses, local storefronts,
+startups, and independent repair shops. Every service is designed to eliminate manual bottlenecks,
+reduce recurring software and maintenance overhead, and deliver reliable, maintainable systems at
+competitive small-business rates.
+
+% ════════════════════════════════════════════════════════════
+\partbanner{Part I — Small Business Digital, AI \& IT Solutions}
+
+\service{01}{Software Development}{Replacing manual data entry, disconnected spreadsheets, and repetitive administrative tasks with reliable custom tools.}
+\begin{itemize}
+  \svc{Custom Internal Tools \& Dashboards}{Lightweight desktop or browser-based applications tailored to track inventory, orders, job statuses, or client records without bloated enterprise software fees.}
+  \svc{Workflow \& Spreadsheet Automation}{Automated scripts and data pipelines that clean records, generate PDF invoices or reports, sync CSVs, and eliminate hours of repetitive copy-pasting.}
+  \svc{API \& Third-Party Integrations}{Connecting existing business tools---such as POS systems, accounting platforms, CRMs, or booking calendars---so data flows automatically without double entry.}
+  \svc{Legacy Tool Modernization}{Upgrading or migrating outdated local databases, Access sheets, or fragile desktop scripts into clean, maintainable modern software.}
+\end{itemize}
+
+\service{02}{Websites \& Applications}{Fast, high-converting digital storefronts and customer-facing web or mobile tools built for local discovery.}
+\begin{itemize}
+  \svc{Small Business Websites \& Landing Pages}{Fast-loading, mobile-first websites structured around local search visibility, clear service breakdowns, and direct lead capture (forms, click-to-call, booking links).}
+  \svc{Booking, Quote \& Intake Portals}{Custom web forms and client portals that let customers schedule appointments, upload files, or request structured project estimates online.}
+  \svc{Web \& Cross-Platform Applications}{Full-stack customer portals, membership directories, or lightweight progressive web apps (PWAs) built for speed and minimal monthly hosting overhead.}
+  \svc{Website Performance, Domain \& Hosting Overhauls}{Migrating sluggish, overpriced sites onto clean, low-cost infrastructure with proper SSL encryption, custom domain routing, and rapid load times.}
+\end{itemize}
+
+\service{03}{AI Integration}{Practical, high-ROI AI workflows that save staff hours without technical hype or runaway subscription costs.}
+\begin{itemize}
+  \svc{24/7 Customer Support \& Lead-Capture Assistants}{Custom AI assistants trained strictly on your business's own FAQs, pricing, and policies to answer questions and capture leads after hours.}
+  \svc{Internal Document \& Knowledge Search}{Private search tools that allow staff to query standard operating procedures, equipment manuals, contracts, or past job notes in plain English.}
+  \svc{Automated Inbox, Form \& Document Triage}{AI workflows that categorize incoming emails, extract line-item data from PDF receipts or invoices, and draft accurate replies for quick human review.}
+  \svc{Voice \& Appointment Intake Assistants}{Automated phone and SMS intake flows that capture caller details, qualify service inquiries, and log bookings straight into your calendar or CRM.}
+\end{itemize}
+
+\service{04}{IT Infrastructure \& Automation}{Keeping small offices, clinics, and retail locations secure, connected, and backed up without a full-time IT department.}
+\begin{itemize}
+  \svc{Small Office Network \& Wi-Fi Optimization}{Eliminating dead zones, configuring business-grade routers and mesh access points, separating guest vs.\ staff networks (VLANs), and securing POS terminals.}
+  \svc{Workstation Setup, Tune-Ups \& Hardware Upgrades}{Deploying new office computers, upgrading sluggish machines (RAM/SSD), standardizing software setups, and resolving local hardware bottlenecks.}
+  \svc{Automated Cloud \& Local Backup Systems}{Implementing hands-off, redundant 3-2-1 backup schedules so accidental deletions, ransomware, or drive failures never halt daily operations.}
+  \svc{Business Email, Domain \& Access Security}{Configuring custom domain email (Google Workspace / Microsoft 365), enforcing two-factor authentication (2FA), password vaults, and SPF/DKIM/DMARC records so client emails never land in spam.}
+\end{itemize}
+
+% ════════════════════════════════════════════════════════════
+\partbanner{Part II — Hardware, Embedded Systems \& Automotive Electronics}
+
+\service{05}{Electrical Design}{Practical circuit architecture, power planning, and custom board layouts for product startups, repair shops, and specialized equipment.}
+\begin{itemize}
+  \svc{Schematic Capture \& PCB Layout}{Multi-layer printed circuit board design (KiCad / Altium) from initial component selection through manufacturing-ready Gerber files and Bills of Materials (BOM).}
+  \svc{Power Supply \& Sensor Interface Circuits}{Designing regulated power rails, battery-charging and protection circuits, and analog front-end conditioning for reliable sensor readings.}
+  \svc{Legacy Board Reverse-Engineering \& Modernization}{Recreating schematics for discontinued or obsolete control boards and redesigning them with modern, readily available components.}
+  \svc{Signal Integrity \& Design-for-Manufacturability (DFM) Reviews}{Auditing existing schematics and PCB layouts to catch noise issues, thermal bottlenecks, or assembly errors before fabrication.}
+\end{itemize}
+
+\service{06}{Electronics System Development}{Turning product ideas into working physical prototypes, smart facility sensors, and connected hardware devices.}
+\begin{itemize}
+  \svc{Microcontroller Firmware \& Embedded C/C++}{Developing deterministic, low-power firmware for ESP32, STM32, Arduino, and Raspberry Pi platforms across UART, SPI, I2C, and CAN interfaces.}
+  \svc{IoT Monitoring \& Alert Systems}{Custom sensor nodes for small businesses---such as walk-in cooler temperature alerts, equipment runtime tracking, or environmental monitoring---linked to mobile or web dashboards.}
+  \svc{Rapid Hardware Prototyping \& Bench Bring-Up}{Breadboarding, fine-pitch SMD/through-hole soldering, and oscilloscope/logic-analyzer debugging to take hardware concepts from bench validation to enclosed prototypes.}
+  \svc{Hardware-to-Cloud \& Custom Controller Integration}{Bridging physical switches, motors, relays, or industrial sensors with local touchscreen interfaces or remote cloud applications.}
+\end{itemize}
+
+\service{07}{Automotive Electronics \& Modernization}{Solving stubborn low-voltage electrical faults, rebuilding degraded wiring, and retrofitting older vehicles with modern tech---for both independent repair shops and vehicle owners.}
+\begin{itemize}
+  \svc{Electrical Fault Diagnostics \& Parasitic Draw Tracing}{Pinpointing intermittent shorts, broken grounds, corroded connectors, and overnight battery drains using oscilloscopes, multimeters, and circuit tracing---saving repair bays hours of guesswork.}
+  \svc{Custom Wiring Harnesses \& Harness Restoration}{Repairing heat-damaged, rodent-chewed, or brittle factory harnesses, and building clean, labeled, heat-shrunk sub-harnesses for engine swaps, restorations, and classic vehicles.}
+  \svc{Modern Infotainment, Display \& Camera Retrofits}{Upgrading older dashboards with Apple CarPlay / Android Auto head units, backup cameras, dashcams, and blind-spot sensors using clean, relay-switched hidden wiring.}
+  \svc{Custom Digital Gauges, Switches \& Sensor Integration}{Installing aftermarket telemetry sensors (oil pressure, coolant temp, wideband AFR), custom switch panels, and microcontroller-based digital displays for project vehicles.}
+  \svc{CAN Bus \& Module Communication Troubleshooting}{Diagnosing communication dropouts between vehicle control modules, reading sensor signals, and integrating aftermarket controllers cleanly into existing vehicle networks.}
+  \svc{B2B Overflow Support for Auto Repair Shops}{Serving as an on-call electrical and electronics specialist for local garages---handling time-consuming wiring repairs, module bench-testing, and aftermarket tech installs so shop lifts stay moving.}
+\end{itemize}
+
+% ════════════════════════════════════════════════════════════
+\needspace{14\baselineskip}
+\section*{\Large\bfseries\color{charcoal}Service Summary \& Engagement Model}
+\vspace{-8pt}{\color{slate!60}\rule{\linewidth}{0.6pt}}
+
+\vspace{2pt}
+{\small
+\renewcommand{\arraystretch}{1.55}
+\rowcolors{2}{rowtint}{white}
+\begin{tabularx}{\linewidth}{>{\bfseries\raggedright\arraybackslash}p{0.25\linewidth} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+  \rowcolor{navy}
+  \color{white}Service Segment & \color{white}\bfseries Ideal Client & \color{white}\bfseries Typical Deliverables \& Engagement \\
+  01 Software Development & Retailers, trades, clinics, service offices & Fixed-scope automation scripts, custom dashboards, API connectors \\
+  02 Websites \& Apps & Local businesses launching or upgrading online & Turnkey business sites, quote/booking portals, fast hosting setups \\
+  03 AI Integration & Customer-facing teams \& busy office staff & Trained FAQ/lead chatbots, private SOP search, email/PDF triage \\
+  04 IT \& Automation & Small offices, retail shops, medical/dental clinics & On-site network/Wi-Fi setup, PC upgrades, 3-2-1 backup, email security \\
+  05 Electrical Design & Hardware startups, labs, equipment builders & Schematics, multi-layer PCBs, Gerber/BOM packages, DFM reviews \\
+  06 Electronics Systems & Commercial facilities, product founders & Embedded firmware, IoT alert sensors, tested bench prototypes \\
+  07 Automotive Electronics & Independent auto shops \& classic/project car owners & Parasitic draw diagnostics, harness rebuilds, CarPlay/sensor retrofits \\
+\end{tabularx}
+}
+
+\vspace{12pt}
+\noindent{\setlength{\fboxsep}{10pt}\fcolorbox{gold}{goldtint}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \textbf{\color{charcoal}Engagement \& Scope Policy:} All projects begin with a clear, written scope and transparent fixed or
+  milestone pricing tailored for small businesses. Automotive services cover 12V/24V low-voltage
+  diagnostics, wiring restoration, instrumentation, and aftermarket electronics integration (excluding
+  high-voltage EV/hybrid traction systems and safety-critical airbag/brake/steering control modifications).}}}
+
+\vspace{14pt}
+{\color{muted}Ready to start? Email \href{mailto:salwan.aldhahab@gmail.com}{\textbf{\color{cobalt}salwan.aldhahab@gmail.com}} or visit \href{https://aldhahab.me/services}{\textbf{\color{cobalt}aldhahab.me/services}}.}
+
+\end{document}

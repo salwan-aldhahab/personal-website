@@ -6,7 +6,7 @@ Two websites served from one domain with GitHub Pages.
 |---|---|---|
 | `aldhahab.me` | `/` (`index.html`) | Landing page: choose Portfolio or Services |
 | `aldhahab.me/portfolio` | `portfolio/` | Personal engineering portfolio and project write-ups |
-| `aldhahab.me/services` | `services/` | Software & IT infrastructure services |
+| `aldhahab.me/services` | `services/` | Digital, AI, IT, hardware & automotive electronics services |
 
 ## Structure
 
@@ -30,6 +30,7 @@ Two websites served from one domain with GitHub Pages.
 │   ├── services.js
 │   └── assets/         # logo + favicon
 ├── _brand/             # source logo / palette files (not published)
+├── _documents/         # services catalog LaTeX + PDF (not published)
 └── CNAME
 ```
 
@@ -46,3 +47,20 @@ Folder links such as `portfolio/` need a web server:
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
+
+## Services catalog PDF
+
+The services catalog is kept private in `_documents/` (not on the website)
+and is built from LaTeX:
+
+```sh
+cd _documents
+tectonic aldhahab-services-catalog.tex        # https://tectonic-typesetting.github.io
+# or, with TeX Live installed:
+latexmk -pdf aldhahab-services-catalog.tex && latexmk -c
+```
+
+Tectonic is a single download with no install; TeX Live on Ubuntu is
+`sudo apt install texlive-latex-extra texlive-fonts-recommended latexmk`.
+The web page uses shorter, plain-language wording; when a service is added or
+removed, update both `services/index.html` and the catalog.
